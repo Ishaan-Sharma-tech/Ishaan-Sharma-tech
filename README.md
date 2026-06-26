@@ -24,4 +24,3 @@ My approach focuses on system architecture, prompt engineering, and efficient pr
 I am always exploring new frameworks and sharing my journey in tech. Let's talk about system design, AI, or building the future.
 
 * **X (Twitter):** [@IshaanSharmaDev](https://x.com/IshaanSharmaDev)
-* **LinkedIn:** [Add your LinkedIn URL here once it's ready]
