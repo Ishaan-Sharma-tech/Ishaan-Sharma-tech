@@ -26,4 +26,4 @@ I am always exploring new frameworks and sharing my journey in tech. Let's talk 
 * **X (Twitter):** [@IshaanSharmaDev](https://x.com/IshaanSharmaDev)
 
 
-###Old personal account - active work moved to @tarkven
+###Old personal account - active work moved to [@tarkven](https://github.com/tarkven)###
